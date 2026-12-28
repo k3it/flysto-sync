@@ -1,0 +1,23 @@
+{
+  "name": "flysto-sync",
+  "version": "0.1.0",
+  "description": "Send FlySto flights, with GPS tracks, to MyFlightBook",
+  "type": "module",
+  "bin": {
+    "flysto-sync": "./src/cli.js"
+  },
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "sync": "node src/cli.js",
+    "test": "node --test test/*.test.js",
+    "labels": "node src/labels.js"
+  },
+  "license": "MIT",
+  "private": true,
+  "dependencies": {
+    "@photostructure/tz-lookup": "^11.8.0",
+    "suncalc": "^1.9.0"
+  }
+}

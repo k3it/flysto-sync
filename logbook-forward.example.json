@@ -1,0 +1,19 @@
+{
+  "_comment": "Copy to logbook-forward.json and fill in the TOTAL TO DATE row from your last paper logbook page, in hours. null = left blank on paper.",
+  "lastPaperDate": "2025-01-01",
+  "asel": 0,
+  "amel": 0,
+  "complex": 0,
+  "aatd": 0,
+  "dual": 0,
+  "pic": 0,
+  "day": 0,
+  "night": 0,
+  "xc": 0,
+  "actual": 0,
+  "sim": 0,
+  "appr": null,
+  "ldgDay": null,
+  "ldgNight": null,
+  "total": 0
+}

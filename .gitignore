@@ -1,0 +1,11 @@
+node_modules/
+# Credentials and personal flight data
+.env
+.env.*
+!.env.example
+.mfb-token.json*
+.flysto-sync-state.json*
+logbook-forward.json
+input/
+out/
+*.csv
